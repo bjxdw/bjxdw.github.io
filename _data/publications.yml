@@ -8,7 +8,7 @@ main:
     #code: "https://bjxdw.github.io/"
     #bibtex: "https://bjxdw.github.io/"
     page: "https://bjxdw.github.io/PhysReader/"
-    #arxiv: "https://arxiv.org/abs/XXXX.XXXXX"
+    arxiv: "https://arxiv.org/abs/2611.34894"
     image: "./assets/img/PhysReader_Teaser.png"
     notes: "Under Review"
 
