@@ -9,6 +9,8 @@ main:
     #bibtex: "https://bjxdw.github.io/"
     page: "https://bjxdw.github.io/PhysReader/"
     arxiv: "https://arxiv.org/abs/2611.34894"
+    code: "https://github.com/bjxdw/PhysReader"
+    hf: "https://huggingface.co/collections/bjxdw/physreader-6b09091d12a54ec599b5a437"
     image: "./assets/img/PhysReader_Teaser.png"
     notes: "Under Review"
 
